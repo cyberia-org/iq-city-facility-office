@@ -1,0 +1,17 @@
+{
+  "name": "facility-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for IQ CITY FACILITY OFFICE landing page",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "facility_wasm_bg.wasm",
+    "facility_wasm.js",
+    "facility_wasm.d.ts"
+  ],
+  "main": "facility_wasm.js",
+  "types": "facility_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
